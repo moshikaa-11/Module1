@@ -16,22 +16,28 @@ To write a Python program to check whether the given number is **even** or **odd
 Name: Moshikaa Suresh
 Reg No: 26000027
 
+```python
 a = int(input("Enter an integer: "))
+
 if a % 2 == 0:
     print("EVEN")
 else:
-    print("ODD")```
+    print("ODD")
+```
 
 ## Output
 
-For an input of 4:
-
-Enter an integer: 4
+For an input of `8`:
+```text
+Enter an integer: 8
 EVEN
-For an input of 77:
+```
 
-Enter an integer: 77
+For an input of `-3`:
+```text
+Enter an integer: -3
 ODD
+```
 
 ## Result
 The program correctly identifies positive and negative integers as even or odd.
