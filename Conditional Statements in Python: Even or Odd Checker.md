@@ -14,6 +14,7 @@ To write a Python program to check whether the given number is **even** or **odd
 ## 🧾 Program
 
 Name: Moshikaa Suresh
+
 Reg No: 26000027
 
 ```python
@@ -27,15 +28,15 @@ else:
 
 ## Output
 
-For an input of `8`:
+For an input of `12`:
 ```text
-Enter an integer: 8
+Enter an integer: 12
 EVEN
 ```
 
-For an input of `-3`:
+For an input of `33`:
 ```text
-Enter an integer: -3
+Enter an integer: 33
 ODD
 ```
 
