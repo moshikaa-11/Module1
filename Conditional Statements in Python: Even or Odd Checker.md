@@ -12,10 +12,10 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-Name: Moshikaa Suresh
+```Name: Moshikaa Suresh
 Reg No: 26000027
-a = int(input("Enter an integer: "))
 
+a = int(input("Enter an integer: "))
 if a % 2 == 0:
     print("EVEN")
 else:
@@ -33,4 +33,4 @@ Enter an integer: 77
 ODD
 
 ## Result
-The program correctly identifies positive and negative integers as even or odd.
+The program correctly identifies positive and negative integers as even or odd.```
